@@ -1,0 +1,31 @@
+/* Print-specific styles — hides all UI chrome, shows only the resume. */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #resume-to-print,
+  #resume-to-print * {
+    visibility: visible;
+  }
+
+  #resume-to-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
